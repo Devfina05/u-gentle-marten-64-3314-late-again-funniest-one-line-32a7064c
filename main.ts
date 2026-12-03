@@ -36,7 +36,7 @@ function checkGate(text: string): { chars: number; lines: number } {
 
 const counts = checkGate(ENTRY);
 console.log(
-  `excuse OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} line`,
+  `excuse OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} line — the lock says I don't live here`,
 );
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
